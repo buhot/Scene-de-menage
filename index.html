@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Scène de ménage</title>
+<meta name="theme-color" content="#7b2ff7">
+<meta name="description" content="Le jeu des tâches ménagères en famille">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Scène de ménage">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="logo">🧹 Scène de ménage</div>
+  </header>
+  <main id="view"></main>
+  <nav id="tabs">
+    <button data-tab="rank"><span>🏆</span><small>Classement</small></button>
+    <button data-tab="play"><span>✨</span><small>Jouer</small></button>
+    <button data-tab="history"><span>📜</span><small>Historique</small></button>
+    <button data-tab="settings"><span>⚙️</span><small>Réglages</small></button>
+  </nav>
+</div>
+<div id="fx"></div>
+<div id="modal" class="hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>
